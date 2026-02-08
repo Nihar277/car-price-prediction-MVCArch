@@ -1,0 +1,161 @@
+Brand,Model,Year,Price_INR,Fuel_Type,Transmission,Body_Type,Engine_CC,Mileage_Kmpl,Seating_Capacity,Fuel_Tank_Ltr,Airbags,ABS,Power_Steering,Power_Windows,AC,Music_System,Sunroof,Alloy_Wheels,Parking_Sensors,Rear_Camera,Touchscreen
+Maruti Suzuki,Alto 800,2022,350000,Petrol,Manual,Hatchback,796,22.5,5,35.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Hyundai,Creta,2023,1580000,Diesel,Automatic,SUV,1493,21.4,5,50.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Tata,Nexon,2021,920000,Petrol,Manual,SUV,1199,17.4,5,44.0,2,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No
+Maruti Suzuki,Swift,2020,680000,Petrol,AMT,Hatchback,1197,21.2,5,37.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Honda,City,2023,1450000,Petrol,CVT,Sedan,1498,18.4,5,40.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Mahindra,Thar,2022,1620000,Diesel,Manual,SUV,2184,15.2,4,57.0,2,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No
+Maruti Suzuki,WagonR,2019,420000,CNG,Manual,Hatchback,998,26.6,5,35.0,1,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Tata,Altroz,2021,750000,Diesel,Manual,Hatchback,1497,23.3,5,37.0,2,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No
+Kia,Seltos,2022,1680000,Petrol,DCT,SUV,1353,16.8,5,50.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Hyundai,i20,2020,820000,Petrol,Manual,Hatchback,1197,20.4,5,37.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No
+Toyota,Innova Crysta,2021,1950000,Diesel,Manual,MUV,2393,15.6,7,55.0,3,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No
+Maruti Suzuki,Baleno,2022,850000,Petrol,Automatic,Hatchback,1197,22.9,5,37.0,2,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No
+Mahindra,XUV700,2023,2250000,Diesel,Automatic,SUV,2184,16.3,7,60.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Renault,Kwid,2020,320000,Petrol,Manual,Hatchback,799,22.3,5,28.0,1,Yes,Yes,Yes,No,Yes,No,No,No,No,No
+Honda,Amaze,2021,780000,Diesel,Manual,Sedan,1498,24.7,5,35.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Tata,Punch,2022,720000,Petrol,AMT,SUV,1199,18.8,5,37.0,2,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No
+Hyundai,Venue,2021,1120000,Petrol,DCT,SUV,998,18.2,5,45.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Maruti Suzuki,Ertiga,2020,950000,Petrol,Manual,MUV,1462,19.3,7,45.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Volkswagen,Taigun,2023,1650000,Petrol,Automatic,SUV,1498,17.5,5,50.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Tata,Harrier,2022,1980000,Diesel,Automatic,SUV,1956,16.8,7,50.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Maruti Suzuki,Brezza,2021,980000,Petrol,Manual,SUV,1462,18.7,5,48.0,2,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No
+Kia,Sonet,2022,1150000,Diesel,AMT,SUV,1493,24.1,5,45.0,6,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes
+Hyundai,Verna,2020,1050000,Diesel,Manual,Sedan,1493,25.4,5,45.0,6,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No
+Toyota,Fortuner,2021,3550000,Diesel,Automatic,SUV,2755,14.3,7,80.0,7,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Maruti Suzuki,Dzire,2019,620000,Petrol,Manual,Sedan,1197,22.4,5,37.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Tata,Safari,2023,2450000,Diesel,Automatic,SUV,1956,16.1,7,50.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Honda,Elevate,2024,1420000,Petrol,CVT,SUV,1498,16.9,5,47.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Mahindra,Scorpio-N,2022,1850000,Diesel,Manual,SUV,2184,15.4,7,60.0,6,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes
+Renault,Triber,2021,650000,Petrol,Manual,MUV,999,18.3,7,40.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Volkswagen,Virtus,2023,1580000,Petrol,Automatic,Sedan,1498,18.7,5,45.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Maruti Suzuki,Celerio,2020,480000,CNG,Manual,Hatchback,998,26.1,5,35.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Hyundai,Alcazar,2022,1920000,Diesel,Automatic,SUV,1493,20.4,7,50.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+MG,Hector,2021,1650000,Petrol,DCT,SUV,1451,15.8,5,60.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Nissan,Magnite,2022,780000,Petrol,CVT,SUV,999,17.7,5,40.0,2,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes
+Skoda,Kushaq,2023,1620000,Petrol,Automatic,SUV,1498,17.6,5,50.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Maruti Suzuki,S-Presso,2021,450000,CNG,Manual,Hatchback,998,25.3,5,27.0,2,Yes,Yes,Yes,No,Yes,No,No,No,No,No
+Tata,Tigor,2020,580000,Petrol,Manual,Sedan,1199,20.3,5,35.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Kia,Carens,2023,1480000,Petrol,Automatic,MUV,1353,16.2,7,45.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Hyundai,Grand i10 Nios,2021,680000,Petrol,AMT,Hatchback,1197,20.7,5,37.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Toyota,Urban Cruiser Hyryder,2023,1850000,Hybrid,Automatic,SUV,1490,27.9,5,45.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Mahindra,XUV300,2020,950000,Diesel,Manual,SUV,1497,20.1,5,42.0,2,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No
+Honda,City Hybrid,2024,1920000,Hybrid,Automatic,Sedan,1498,26.5,5,40.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Renault,Kiger,2022,750000,Petrol,Manual,SUV,999,18.6,5,40.0,4,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No
+Skoda,Slavia,2023,1550000,Petrol,Automatic,Sedan,1498,18.9,5,45.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+MG,Astor,2022,1450000,Petrol,CVT,SUV,1349,16.8,5,45.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Jeep,Compass,2021,2450000,Diesel,Automatic,SUV,1956,17.1,5,60.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Maruti Suzuki,Alto 800,2018,280000,Petrol,Manual,Hatchback,796,22.7,5,35.0,0,Yes,Yes,No,No,Yes,No,No,No,No,No
+Hyundai,i20,2023,1150000,Petrol,DCT,Hatchback,998,20.2,5,37.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Tata,Nexon EV,2022,1680000,Electric,Automatic,SUV,0,312.0,5,30.2,2,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes
+Mahindra,Bolero,2019,720000,Diesel,Manual,SUV,1493,16.7,7,60.0,0,Yes,Yes,No,No,Yes,No,No,No,No,No
+Toyota,Glanza,2021,780000,Petrol,Manual,Hatchback,1197,22.3,5,37.0,2,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No
+Volkswagen,Polo,2020,750000,Petrol,Manual,Hatchback,999,18.2,5,42.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+MG,ZS EV,2021,2250000,Electric,Automatic,SUV,0,419.0,5,44.5,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Hyundai,Aura,2020,650000,Petrol,Manual,Sedan,1197,20.5,5,37.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Maruti Suzuki,WagonR,2023,650000,CNG,Manual,Hatchback,998,26.1,5,35.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Tata,Altroz iTurbo,2022,920000,Petrol,DCT,Hatchback,1199,18.6,5,37.0,2,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No
+Kia,EV6,2023,6550000,Electric,Automatic,SUV,0,528.0,5,77.4,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Honda,CR-V,2020,3250000,Diesel,Automatic,SUV,1597,18.6,7,58.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Nissan,Kicks,2019,850000,Petrol,Manual,SUV,1498,16.1,5,50.0,2,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No
+Mahindra,Scorpio Classic,2021,1250000,Diesel,Manual,SUV,2179,15.4,7,60.0,2,Yes,Yes,Yes,No,Yes,No,No,No,No,No
+Skoda,Rapid,2019,720000,Petrol,Manual,Sedan,1598,16.9,5,55.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Mercedes-Benz,GLC,2022,6850000,Diesel,Automatic,SUV,1950,17.2,5,66.0,9,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+BMW,3 Series,2021,5250000,Petrol,Automatic,Sedan,1998,16.3,5,59.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Audi,Q5,2020,4850000,Diesel,Automatic,SUV,1968,17.4,5,75.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Maruti Suzuki,Swift,2024,850000,Petrol,AMT,Hatchback,1197,22.4,5,37.0,6,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes
+Hyundai,Tucson,2023,3250000,Diesel,Automatic,SUV,1999,18.1,5,62.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Tata,Tiago,2021,520000,Petrol,Manual,Hatchback,1199,23.8,5,35.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Mahindra,Thar LX,2023,1680000,Diesel,Automatic,SUV,2184,15.2,4,57.0,2,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No
+Toyota,Camry Hybrid,2022,4550000,Hybrid,Automatic,Sedan,2487,23.5,5,50.0,9,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Kia,Seltos GTX,2023,1950000,Diesel,DCT,SUV,1493,21.1,5,50.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Renault,Kwid Climber,2022,450000,Petrol,Manual,Hatchback,999,22.3,5,28.0,1,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Honda,Amaze Diesel,2020,720000,Diesel,Manual,Sedan,1498,25.8,5,35.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Maruti Suzuki,Ignis,2021,620000,Petrol,AMT,Hatchback,1197,20.9,5,32.0,2,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No
+Tata,Tiago NRG,2022,680000,Petrol,Manual,Hatchback,1199,23.8,5,35.0,2,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No
+Hyundai,Exter,2024,750000,Petrol,AMT,SUV,1197,19.4,5,37.0,2,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes
+Mahindra,Marazzo,2020,1150000,Diesel,Manual,MUV,1497,17.3,7,45.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No
+Tata,Nexon Dark Edition,2023,1280000,Diesel,AMT,SUV,1497,24.1,5,44.0,2,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes
+Ford,EcoSport,2019,750000,Petrol,Automatic,SUV,1497,17.9,5,52.0,6,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No
+Maruti Suzuki,Ciaz,2020,820000,Petrol,Manual,Sedan,1462,20.7,5,43.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No
+Hyundai,Santro,2019,450000,Petrol,Manual,Hatchback,1086,20.3,5,35.0,1,Yes,Yes,Yes,No,Yes,No,No,No,No,No
+Kia,Carnival,2021,3250000,Diesel,Automatic,MUV,2199,14.1,7,60.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+MG,Gloster,2022,3850000,Diesel,Automatic,SUV,1996,13.9,7,75.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Toyota,Fortuner Legender,2023,4250000,Diesel,Automatic,SUV,2755,14.3,7,80.0,7,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Volkswagen,Tiguan,2021,3450000,Diesel,Automatic,SUV,1968,16.8,5,60.0,7,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Skoda,Kodiaq,2020,3250000,Diesel,Automatic,SUV,1968,16.2,7,60.0,9,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Jeep,Meridian,2023,3550000,Diesel,Automatic,SUV,1956,16.9,7,60.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Renault,Duster,2018,650000,Diesel,Manual,SUV,1461,19.7,5,50.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Maruti Suzuki,Vitara Brezza,2019,780000,Diesel,Manual,SUV,1248,24.3,5,48.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Tata,Hexa,2019,1150000,Diesel,Manual,SUV,2179,14.9,7,65.0,6,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No
+Honda,Jazz,2019,680000,Petrol,Manual,Hatchback,1199,18.7,5,40.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Hyundai,Elite i20,2018,580000,Petrol,Manual,Hatchback,1197,18.6,5,45.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Nissan,Terrano,2018,720000,Diesel,Manual,SUV,1461,19.4,5,50.0,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Mahindra,TUV300,2019,650000,Diesel,Manual,SUV,1493,18.5,7,60.0,2,Yes,Yes,Yes,No,Yes,No,No,No,No,No
+Datsun,GO,2020,320000,Petrol,Manual,Hatchback,1198,20.7,5,35.0,1,Yes,Yes,Yes,No,Yes,No,No,No,No,No
+Datsun,GO Plus,2019,380000,Petrol,Manual,MUV,1198,19.8,7,35.0,1,Yes,Yes,Yes,No,Yes,No,No,No,No,No
+Volvo,XC90,2021,8550000,Diesel,Automatic,SUV,1969,16.7,7,71.0,7,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+BMW,X1,2022,4850000,Petrol,Automatic,SUV,1998,16.5,5,51.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Audi,A4,2021,4250000,Petrol,Automatic,Sedan,1984,16.9,5,54.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Mercedes-Benz,C-Class,2020,4550000,Diesel,Automatic,Sedan,1950,20.4,5,66.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Jaguar,XF,2019,4250000,Diesel,Automatic,Sedan,1999,17.9,5,63.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Mercedes-Benz,E-Class,2022,7850000,Petrol,Automatic,Sedan,1991,13.2,5,66.0,9,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+BMW,5 Series,2023,7250000,Diesel,Automatic,Sedan,1995,18.4,5,68.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Audi,A6,2021,6550000,Diesel,Automatic,Sedan,1968,18.6,5,73.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Mercedes-Benz,S-Class,2020,12500000,Petrol,Automatic,Sedan,2999,12.5,5,80.0,9,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+BMW,7 Series,2021,13850000,Diesel,Automatic,Sedan,2993,15.6,5,78.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Audi,Q7,2022,8550000,Diesel,Automatic,SUV,2967,12.4,7,85.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Mercedes-Benz,GLE,2023,9850000,Petrol,Automatic,SUV,1950,13.9,5,85.0,9,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+BMW,X3,2022,6850000,Diesel,Automatic,SUV,1995,16.7,5,65.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Audi,Q3,2021,4550000,Petrol,Automatic,SUV,1984,16.2,5,60.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Mercedes-Benz,GLS,2022,11550000,Diesel,Automatic,SUV,2925,12.8,7,85.0,9,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+BMW,X5,2023,9550000,Petrol,Automatic,SUV,2998,14.1,5,83.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Audi,A8,2021,14850000,Petrol,Automatic,Sedan,2995,12.2,5,82.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Jaguar,XE,2020,3850000,Diesel,Automatic,Sedan,1999,17.2,5,63.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Land Rover,Discovery Sport,2021,6550000,Diesel,Automatic,SUV,1999,16.8,7,70.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Range Rover,Evoque,2022,7250000,Petrol,Automatic,SUV,1997,14.9,5,67.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Porsche,Macan,2023,8850000,Petrol,Automatic,SUV,1984,12.6,5,65.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Volvo,S60,2021,4850000,Petrol,Automatic,Sedan,1969,15.8,5,58.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Volvo,XC60,2022,6850000,Diesel,Automatic,SUV,1969,16.2,5,71.0,7,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Volvo,XC40,2023,4550000,Petrel,Automatic,SUV,1969,14.7,5,54.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Lexus,ES,2022,6350000,Hybrid,Automatic,Sedan,2487,22.3,5,50.0,10,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Lexus,NX,2023,6850000,Hybrid,Automatic,SUV,2494,18.9,5,55.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Porsche,Cayenne,2021,13550000,Petrol,Automatic,SUV,2995,11.3,5,75.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Maserati,Ghibli,2020,11850000,Diesel,Automatic,Sedan,2987,15.2,5,70.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Bentley,Flying Spur,2022,35500000,Petrol,Automatic,Sedan,3996,10.8,5,90.0,12,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Rolls Royce,Ghost,2021,75000000,Petrol,Automatic,Sedan,6749,9.2,5,82.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Lamborghini,Urus,2022,35000000,Petrol,Automatic,SUV,3996,9.8,5,75.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Ferrari,Portofino,2021,38500000,Petrol,Automatic,Coupe,3855,9.4,2,78.0,6,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes
+Porsche,911,2023,18500000,Petrol,Automatic,Coupe,2981,10.2,4,64.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Mercedes-Benz,G-Class,2022,18550000,Diesel,Automatic,SUV,2925,11.5,5,100.0,9,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+BMW,X7,2023,12850000,Diesel,Automatic,SUV,2993,14.2,7,83.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Audi,e-tron,2022,10550000,Electric,Automatic,SUV,0,379.0,5,95.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Jaguar,I-PACE,2021,11850000,Electric,Automatic,SUV,0,470.0,5,90.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Mercedes-Benz,EQC,2022,10750000,Electric,Automatic,SUV,0,414.0,5,80.0,9,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+BMW,iX,2023,12550000,Electric,Automatic,SUV,0,425.0,5,76.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Audi,RS5,2022,11250000,Petrol,Automatic,Coupe,2894,11.8,4,58.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Mercedes-Benz,AMG GT,2021,22500000,Petrol,Automatic,Coupe,3982,10.5,2,75.0,8,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes
+Land Rover,Range Rover,2023,23500000,Diesel,Automatic,SUV,2997,12.1,5,105.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Land Rover,Defender,2022,8850000,Diesel,Automatic,SUV,1997,15.3,5,90.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Jeep,Wrangler,2021,6350000,Petrol,Automatic,SUV,1995,12.1,5,81.0,4,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes
+Jeep,Grand Cherokee,2022,7850000,Diesel,Automatic,SUV,2987,13.6,5,93.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Maserati,Levante,2021,14850000,Petrol,Automatic,SUV,2979,11.9,5,80.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Bentley,Bentayga,2022,42500000,Petrol,Automatic,SUV,3996,10.2,5,85.0,12,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Porsche,Panamera,2023,16850000,Hybrid,Automatic,Sedan,2894,16.8,4,80.0,8,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Aston Martin,DB11,2021,33500000,Petrol,Automatic,Coupe,3982,9.6,2,78.0,6,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes
+McLaren,GT,2022,38500000,Petrol,Automatic,Coupe,3994,8.9,2,72.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Lexus,LX,2022,25500000,Diesel,Automatic,SUV,3346,11.7,7,93.0,10,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Volvo,S90,2023,6550000,Hybrid,Automatic,Sedan,1969,16.9,5,60.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Maruti Suzuki,Fronx,2023,950000,Petrol,AMT,Crossover,1197,21.5,5,37.0,6,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes
+Tata,Tiago EV,2023,1050000,Electric,Automatic,Hatchback,0,315.0,5,26.0,2,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes
+Mahindra,XUV400,2023,1850000,Electric,Automatic,SUV,0,456.0,5,39.4,2,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Citroen,C3,2022,750000,Petrol,Manual,Hatchback,1199,19.8,5,36.0,2,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No
+Citroen,C5 Aircross,2021,3250000,Diesel,Automatic,SUV,1997,18.6,5,53.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Toyota,Vellfire,2022,9500000,Hybrid,Automatic,MUV,2494,16.3,7,75.0,7,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+BYD,e6,2023,3200000,Electric,Automatic,MUV,0,415.0,5,71.7,6,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes
+BYD,Atto 3,2023,3550000,Electric,Automatic,SUV,0,521.0,5,60.48,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Maruti Suzuki,Jimny,2023,1285000,Petrol,Manual,SUV,1462,16.9,4,40.0,6,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes
+Hyundai,Ioniq 5,2023,4650000,Electric,Automatic,SUV,0,631.0,5,72.6,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Mini,Cooper,2021,4250000,Petrol,Automatic,Hatchback,1499,16.8,4,44.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Mini,Countryman,2022,4850000,Petrol,Automatic,SUV,1998,14.2,5,61.0,6,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Maruti Suzuki,Invicto,2024,2950000,Hybrid,Automatic,MUV,1987,23.2,7,50.0,7,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes

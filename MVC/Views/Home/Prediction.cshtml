@@ -1,0 +1,557 @@
+@{
+    ViewData["Title"] = "Car Recommendation System";
+}
+
+<!-- Kendo (same versions you used) -->
+<link rel="stylesheet" href="https://kendo.cdn.telerik.com/2023.3.1114/styles/kendo.default-v2.min.css" />
+<script src="https://kendo.cdn.telerik.com/2023.3.1114/js/jquery.min.js"></script>
+<script src="https://kendo.cdn.telerik.com/2023.3.1114/js/kendo.all.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<!-- Professional font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+    :root {
+        --bg: #f5f7fb;
+        --card: #ffffff;
+        --muted: #6b7280;
+        --primary: #0f62fe;
+        --accent: #06b6d4;
+        --surface-2: #eef2ff;
+        --glass: rgba(255, 255, 255, 0.6);
+        --shadow: 0 8px 30px rgba(16, 24, 40, 0.08);
+        --radius: 12px;
+    }
+
+    body {
+        margin: 0;
+        font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+        background: linear-gradient(180deg, #f6f9ff 0%, var(--bg) 100%);
+        color: #111827;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .form-wrap {
+        max-width: 720px;
+        margin: 48px auto;
+        padding: 28px;
+    }
+
+    .form-container {
+        background: var(--card);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        padding: 28px;
+        border: 1px solid rgba(15, 22, 57, 0.04);
+        transition: transform .28s cubic-bezier(.2, .9, .2, 1), box-shadow .28s ease;
+        overflow: hidden;
+    }
+
+    .form-container:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 18px 45px rgba(16, 24, 40, 0.12);
+    }
+
+    .header {
+        display: flex;
+        gap: 16px;
+        align-items: center;
+        margin-bottom: 18px;
+    }
+
+    .logo {
+        width: 54px;
+        height: 54px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, var(--primary), var(--accent));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: 700;
+        box-shadow: 0 6px 18px rgba(15, 98, 254, 0.12);
+        flex-shrink: 0;
+    }
+
+    .title {
+        font-size: 20px;
+        font-weight: 700;
+        margin: 0;
+        color: #0f172a;
+    }
+
+    .subtitle {
+        margin: 0;
+        color: var(--muted);
+        font-size: 13px;
+        margin-top: 4px;
+    }
+
+    .k-form-layout {
+        gap: 18px;
+    }
+
+    .k-form-field>label {
+        color: #111827;
+        font-weight: 600;
+        margin-bottom: 8px;
+        display: block;
+    }
+
+    .k-input,
+    .k-dropdown {
+        border-radius: 10px !important;
+    }
+
+    .k-button.k-primary {
+        background: linear-gradient(90deg, var(--primary), #0060e6);
+        border: none !important;
+        box-shadow: 0 8px 30px rgba(15, 98, 254, 0.12);
+        border-radius: 10px;
+        padding: 10px 18px;
+        font-weight: 600;
+    }
+
+    .help-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 14px;
+        color: var(--muted);
+        font-size: 13px;
+    }
+
+    .result-card {
+        display: flex;
+        gap: 14px;
+        align-items: flex-start;
+        background: linear-gradient(180deg, #ffffff, #fbfdff);
+        border-radius: 12px;
+        padding: 14px;
+        border: 1px solid rgba(15, 22, 57, 0.04);
+        box-shadow: 0 8px 20px rgba(16, 24, 40, 0.06);
+        margin-bottom: 12px;
+    }
+
+    .result-thumb {
+        width: 140px;
+        height: 90px;
+        border-radius: 8px;
+        background: linear-gradient(135deg, #f0f4ff, #e0e7ff);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        flex-shrink: 0;
+        position: relative;
+    }
+
+    .result-thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .result-thumb .img-loading {
+        position: absolute;
+        color: #94a3b8;
+        font-size: 11px;
+        text-align: center;
+    }
+
+    .result-body {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .result-body h4 {
+        margin: 0;
+        font-size: 16px;
+        color: #0b1220;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .result-body p {
+        margin: 4px 0 0 0;
+        color: var(--muted);
+        font-size: 13px;
+    }
+
+    .badge {
+        display: inline-block;
+        padding: 6px 10px;
+        background: linear-gradient(90deg, #f0f9ff, #e6f7ff);
+        color: #0366d6;
+        border-radius: 999px;
+        font-weight: 600;
+        font-size: 12px;
+        border: 1px solid rgba(3, 102, 214, 0.06);
+    }
+
+    .price-tag {
+        color: #0f62fe;
+        font-weight: 700;
+        font-size: 16px;
+        white-space: nowrap;
+    }
+
+    @@media (max-width:780px) {
+        .form-wrap {
+            padding: 16px;
+        }
+
+        .form-container {
+            padding: 18px;
+        }
+
+        .result-card {
+            flex-direction: column;
+        }
+
+        .result-thumb {
+            width: 100%;
+            height: 160px;
+        }
+    }
+</style>
+
+<div class="form-wrap">
+    <div class="form-container">
+        <div class="header">
+            <div class="logo">CR</div>
+            <div>
+                <h3 class="title">Car Recommendation System</h3>
+                <p class="subtitle">Tell us what you're looking for — we'll suggest the best matches</p>
+            </div>
+        </div>
+
+        <form id="carForm" method="POST"></form>
+
+        <div class="help-row">
+            <div>Tip: Try increasing budget by 10% to see more options</div>
+            <div class="badge">Fast & Lightweight</div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Configuration - Update this path based on your project structure
+    const IMAGE_BASE_PATH = '/images/cars/';  // Adjust if your path is different
+    const IMAGE_EXTENSIONS = ['.jpg', '.jpeg', '.png', '.webp'];
+    
+    /**
+     * Generate image URL from local images folder
+     * Handles filenames with spaces and special characters
+     */
+    function getCarImageUrl(brand, model) {
+        // Original names with spaces preserved
+        const originalBrand = brand.trim();
+        const originalModel = model.trim();
+        
+        // Clean versions (lowercase, underscores, no special chars)
+        const cleanBrand = brand.toLowerCase().trim().replace(/[^a-z0-9]+/g, '_');
+        const cleanModel = model.toLowerCase().trim().replace(/[^a-z0-9]+/g, '_');
+        
+        // Generate ALL possible filename patterns
+        const patterns = [
+            // With spaces (as-is from your downloads)
+            `${originalBrand} ${originalModel}`,                    // Hyundai Creta
+            `${originalBrand.toLowerCase()} ${originalModel.toLowerCase()}`, // hyundai creta
+            
+            // With underscores
+            `${cleanBrand}_${cleanModel}`,                          // hyundai_creta
+            `${originalBrand}_${originalModel}`,                    // Hyundai_Creta
+            
+            // With hyphens
+            `${cleanBrand}-${cleanModel}`,                          // hyundai-creta
+            `${originalBrand}-${originalModel}`,                    // Hyundai-Creta
+            
+            // No separator
+            `${cleanBrand}${cleanModel}`,                           // hyundaicreta
+            `${originalBrand}${originalModel}`,                     // HyundaiCreta
+            
+            // Model only (various cases)
+            `${originalModel}`,                                     // Creta
+            `${cleanModel}`,                                        // creta
+            `${originalModel.toLowerCase()}`,                       // creta
+            
+            // Brand with space, model without space
+            `${originalBrand} ${cleanModel}`,                       // Hyundai creta
+            `${cleanBrand} ${originalModel}`,                       // hyundai Creta
+            
+            // Additional common patterns
+            `${originalBrand.toUpperCase()} ${originalModel.toUpperCase()}`, // HYUNDAI CRETA
+            `${capitalizeWords(originalBrand)} ${capitalizeWords(originalModel)}`, // Hyundai Creta
+        ];
+        
+        // Remove duplicates
+        const uniquePatterns = [...new Set(patterns)];
+        
+        // Try each pattern with each extension
+        for (const pattern of uniquePatterns) {
+            for (const ext of IMAGE_EXTENSIONS) {
+                // URL encode the pattern to handle spaces properly
+                const encodedPath = IMAGE_BASE_PATH + encodeURIComponent(pattern) + ext;
+                return encodedPath; // Return first attempt, browser will try alternatives via onerror
+            }
+        }
+        
+        // Fallback placeholder
+        return getFallbackImage(brand, model);
+    }
+
+    /**
+     * Capitalize first letter of each word
+     */
+    function capitalizeWords(str) {
+        return str.toLowerCase().split(' ').map(word => 
+            word.charAt(0).toUpperCase() + word.slice(1)
+        ).join(' ');
+    }
+
+    /**
+     * Create fallback image URL for onerror handler
+     * This function generates multiple fallback attempts
+     */
+    function getFallbackImage(brand, model) {
+        return `https://placehold.co/400x250/0f62fe/white?text=${encodeURIComponent(brand + ' ' + model)}&font=roboto`;
+    }
+
+    /**
+     * Generate multiple image source attempts for better matching
+     */
+    function generateImageSources(brand, model) {
+        const sources = [];
+        
+        // Original names with spaces preserved
+        const originalBrand = brand.trim();
+        const originalModel = model.trim();
+        
+        // Clean versions
+        const cleanBrand = brand.toLowerCase().trim().replace(/[^a-z0-9]+/g, '_');
+        const cleanModel = model.toLowerCase().trim().replace(/[^a-z0-9]+/g, '_');
+        
+        const patterns = [
+            `${originalBrand} ${originalModel}`,
+            `${originalBrand.toLowerCase()} ${originalModel.toLowerCase()}`,
+            `${cleanBrand}_${cleanModel}`,
+            `${cleanBrand}-${cleanModel}`,
+            `${originalModel}`,
+            `${cleanModel}`,
+            `${capitalizeWords(originalBrand)} ${capitalizeWords(originalModel)}`,
+        ];
+        
+        for (const pattern of patterns) {
+            for (const ext of IMAGE_EXTENSIONS) {
+                sources.push(IMAGE_BASE_PATH + encodeURIComponent(pattern) + ext);
+            }
+        }
+        
+        return sources;
+    }
+
+    $(document).ready(function () {
+        loadCarForm();
+    });
+
+    function loadCarForm() {
+        $("#carForm").kendoForm({
+            orientation: "vertical",
+            items: [
+                { field: "year", label: "Car Year", editor: yearEditor },
+                { field: "fuel_type", label: "Fuel Type", editor: fuelEditor },
+                { field: "budget", label: "Budget (₹)", editor: budgetEditor },
+                { field: "engine_cc", label: "Engine CC", editor: engineEditor },
+                { field: "transmission", label: "Transmission", editor: transmissionEditor },
+                { field: "body_type", label: "Body Type", editor: bodyEditor },
+                { field: "seating_capacity", label: "Seating Capacity", editor: seatingEditor },
+                { field: "min_mileage", label: "Min Mileage", editor: mileageEditor },
+                { field: "required_features", label: "Required Features", editor: featuresEditor },
+            ],
+
+            submit: function (e) {
+                e.preventDefault();
+
+                let payload = {
+                    year: e.model.year,
+                    fuel_type: e.model.fuel_type,
+                    budget: e.model.budget,
+                    engine_cc: e.model.engine_cc,
+                    transmission: e.model.transmission,
+                    body_type: e.model.body_type,
+                    seating_capacity: e.model.seating_capacity,
+                    min_mileage: e.model.min_mileage,
+                    required_features: e.model.required_features || []
+                };
+
+                console.log("Sending data:", payload);
+
+                $.ajax({
+                    url: "http://127.0.0.1:8000/api/recommend",
+                    type: "POST",
+                    data: JSON.stringify(payload),
+                    processData: false,
+                    contentType: "application/json",
+
+                    success: function (data) {
+                        console.log("API RESPONSE:", data);
+
+                        let cars = data.recommendations || [];
+
+                        if (!cars.length) {
+                            Swal.fire({
+                                icon: 'info',
+                                title: 'No matches found',
+                                text: 'Try relaxing filters or increasing budget',
+                                confirmButtonColor: '#0f62fe'
+                            });
+                            return;
+                        }
+
+                        // Build polished HTML output with images from local folder
+                        let html = `<div style="display:flex;flex-direction:column;gap:12px;min-width:360px;max-height:70vh;overflow-y:auto;">`;
+
+                        cars.forEach((car, i) => {
+                            // Get all possible image sources
+                            const imageSources = generateImageSources(car.brand, car.model);
+                            const primaryImage = imageSources[0];
+                            const fallbackUrl = getFallbackImage(car.brand, car.model);
+                            
+                            // Create a chain of fallback attempts
+                            const fallbackScript = imageSources.slice(1, 5).map((src, idx) => 
+                                `if(this.attempts === undefined) this.attempts = 0; 
+                                 this.attempts++; 
+                                 if(this.attempts < 5) { 
+                                     this.src = '${src}'; 
+                                 } else { 
+                                     this.src = '${fallbackUrl}'; 
+                                 }`
+                            ).join('');
+
+                            html += `
+                                <div class="result-card">
+                                    <div class="result-thumb">
+                                        <img src="${primaryImage}" 
+                                            alt="${car.brand} ${car.model}" 
+                                            loading="lazy"
+                                            onerror="${fallbackScript}" />
+                                    </div>
+                                    <div class="result-body">
+                                        <h4>
+                                            <span>${i + 1}. ${car.brand} ${car.model}</span>
+                                            <span class="price-tag">₹${car.price.toLocaleString()}</span>
+                                        </h4>
+                                        <p><strong>${car.year}</strong> • ${car.fuel_type} • ${car.transmission} • ${car.body_type}</p>
+                                        <p style="margin-top:8px;">
+                                            <strong>Mileage:</strong> ${car.mileage} kmpl &nbsp;•&nbsp; 
+                                            <strong>Engine:</strong> ${car.engine_cc} CC &nbsp;•&nbsp; 
+                                            <strong>Seats:</strong> ${car.seating_capacity}
+                                        </p>
+                                    </div>
+                                </div>
+                            `;
+                        });
+
+                        html += `</div>`;
+
+                        Swal.fire({
+                            title: "Top Recommendations",
+                            html: html,
+                            width: 720,
+                            showCloseButton: true,
+                            focusConfirm: false,
+                            confirmButtonText: 'Close',
+                            confirmButtonColor: '#0f62fe',
+                            customClass: {
+                                popup: 'swal2-bg-white'
+                            }
+                        });
+
+                    },
+                    error: function (err) {
+                        console.log(err);
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'Request failed',
+                            text: 'Unable to get recommendations. Check server or network.',
+                            confirmButtonColor: '#0f62fe'
+                        });
+                    }
+                });
+            }
+        });
+    }
+
+    // EDITORS
+    function yearEditor(container, options) {
+        $(`<input name='${options.field}' />`)
+            .appendTo(container)
+            .kendoNumericTextBox({ min: 2000, max: 2025, format: "n0" });
+    }
+
+    function fuelEditor(container, options) {
+        $(`<input name='${options.field}' />`)
+            .appendTo(container)
+            .kendoDropDownList({
+                optionLabel: "Select Fuel...",
+                dataSource: ["Petrol", "Diesel", "CNG", "Electric", "Hybrid"]
+            });
+    }
+
+    function budgetEditor(container, options) {
+        $(`<input name='${options.field}' />`)
+            .appendTo(container)
+            .kendoNumericTextBox({ min: 100000, max: 10000000, format: "n0" });
+    }
+
+    function engineEditor(container, options) {
+        $(`<input name='${options.field}' />`)
+            .appendTo(container)
+            .kendoNumericTextBox({ min: 600, max: 5000, format: "n0" });
+    }
+
+    function transmissionEditor(container, options) {
+        $(`<input name='${options.field}' />`)
+            .appendTo(container)
+            .kendoDropDownList({
+                optionLabel: "Select Transmission...",
+                dataSource: ["Manual", "Automatic", "AMT", "CVT", "DCT"]
+            });
+    }
+
+    function bodyEditor(container, options) {
+        $(`<input name='${options.field}' />`).appendTo(container).kendoDropDownList({
+            optionLabel: "Select Body Type...",
+            dataSource: ["SUV", "Sedan", "Hatchback", "MUV", "Coupe"]
+        });
+    }
+
+    function seatingEditor(container, options) {
+        $(`<input name='${options.field}' />`).appendTo(container).kendoNumericTextBox({
+            min: 2, max: 10, format: "n0"
+        });
+    }
+
+    function mileageEditor(container, options) {
+        $(`<input name='${options.field}' />`).appendTo(container).kendoNumericTextBox({
+            min: 1, max: 40, format: "n0"
+        });
+    }
+
+    function featuresEditor(container, options) {
+        $(`<input name='${options.field}' />`).appendTo(container).kendoMultiSelect({
+            placeholder: "Select Features...",
+            dataSource: [
+                "Sunroof", "ABS", "Airbags", "Touchscreen", "Alloy_Wheels",
+                "Parking_Sensors", "Rear_Camera", "Cruise_Control"
+            ]
+        });
+    }
+</script>
